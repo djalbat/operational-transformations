@@ -1,8 +1,4 @@
 
 
-                      term  ::=  argument ( ";" argument )+ 
-
-                              |  argument "\\" argument 
-
-                              ;
+                      term  ::=  argument ( ";" | "\\" ) ` argument (-50) ;
 
