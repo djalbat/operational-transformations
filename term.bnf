@@ -1,4 +1,4 @@
 
 
-                      term  ::=  argument ( ";" | "\\" ) ` argument (-50) ;
+                      term  ::=  argument ( ";" | "\\" ) ` argument (-49) ;
 
