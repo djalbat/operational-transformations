@@ -1,4 +1,9 @@
 
 
-                      term  ::=  argument ( ";" | "\\" ) ` argument (-49) ;
+                      term  ::=  argument ";" ` argument - OPERATIONAL_TRANSFORMATIONS_COMPOSITION 
+
+                              |  argument "\\" ` argument - OPERATIONAL_TRANSFORMATIONS_TRANSFORMATION
+
+                              ;
+
 
